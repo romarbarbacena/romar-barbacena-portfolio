@@ -330,3 +330,26 @@ details p{color:var(--ink2);margin-top:10px}
 #lb .x{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
 @media(max-width:900px){.about{grid-template-columns:1fr}.certs.feat{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr}}
 @media(max-width:600px){.certs.feat{grid-template-columns:1fr}}
+
+/* mobile: keep case visuals inside the screen */
+.case>*{min-width:0}
+@media(max-width:600px){
+  .frame{padding:12px}
+  .slide{padding:20px 14px 0}
+  .slide .foot{margin:14px -14px 0}
+  .slide .row{grid-template-columns:1fr}
+  .tbl{overflow-x:auto}
+  .tbl table{font-size:10.5px}
+}
+
+.stats>*,.wchips>*{min-width:0}
+@media(max-width:600px){.stat{padding:14px 10px}.stat b{font-size:21px}.stat span{font-size:10.5px;letter-spacing:.5px}.wchips{grid-template-columns:1fr!important}}
+
+.kpis>*,.ba>*,.grid2>*,.grid3>*{min-width:0}
+@media(max-width:600px){.ba{grid-template-columns:1fr;gap:8px}.ba .arrow{justify-self:center;transform:rotate(90deg)}.ba .side b{font-size:28px}.kpi{padding:16px 12px}.kpi b{font-size:22px;overflow-wrap:anywhere}.kpi span{font-size:11px}}
+@media(max-width:360px){.stat b{font-size:18px}.stat{padding:12px 8px}.stat span{font-size:9.5px}}
+
+.ngrid>*,.dgrid>*{min-width:0}
+
+.eu-chips>*{min-width:0}
+@media(max-width:380px){.eu-chips div{padding:8px 6px}.eu-chips b{font-size:15px}.eu-chips small{font-size:9.5px}}
