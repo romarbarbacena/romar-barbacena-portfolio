@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Case study: Cosmetics Brand Audit · Romar Barbacena</title>
+<link rel="stylesheet" href="style.css?v=10">
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="index.html"><i>RB</i>Romar Barbacena</a>
+  <div class="links"><a href="index.html#work">Case studies</a><a href="index.html#process">Process</a><a href="index.html#faq">FAQ</a></div>
+  <a class="btn sm" href="https://calendly.com/romarbarbacena0/30min" target="_blank" rel="noopener">Book a free call</a>
+</div></nav>
+
+<header class="ch"><div class="wrap">
+  <a class="back" href="index.html#work">← All case studies</a><br>
+  <span class="pill gray">Case study 5 · Training audit</span>
+  <h1>How I checked a cosmetics brand's ads, offer and tracking before it spent more on Meta</h1>
+  <div class="meta"><span><b>Brand:</b> Filipino cosmetics brand</span><span><b>Product:</b> ₱349 liquid highlighter</span><span><b>My role:</b> Policy, offer and tracking audit</span><span><b>Type:</b> FAMA training mission, public data</span></div>
+  <div class="kpis">
+    <div class="kpi"><span>7C offer score</span><b>26/35</b><small>significant offer gaps</small></div>
+    <div class="kpi"><span>Pixel events seen</span><b>2 of 5</b><small>PageView, ViewContent</small></div>
+    <div class="kpi"><span>Policy flags</span><b>3</b><small>civic ad is the biggest</small></div>
+    <div class="kpi"><span>Verdict</span><b style="font-size:22px">Test, don't scale</b></div>
+  </div>
+  <div class="note">A training audit built from public sources: the Meta Ad Library, the brand's website and Meta Pixel Helper. No account access and no results are claimed. The brand name is withheld.</div>
+</div></header>
+
+<main class="wrap">
+  <section class="block rv">
+    <h2>01 · Meta ads policy review</h2>
+    <p class="lede">What I found in the Ad Library, and how risky each finding is.</p>
+    <div class="tw"><table class="data">
+      <tr><th>Finding</th><th>Risk</th><th>Why it matters</th><th>Recommendation</th></tr>
+      <tr><td>A voter-registration ad with no "Paid for by" disclaimer</td><td class="dn">Potentially risky</td><td>Meta treats election and civic content as a special category that needs authorization. Running it unapproved can restrict the ad account.</td><td>Get Special Ad Category authorization, or post civic content organically instead.</td></tr>
+      <tr><td>Both ads tagged "Ad removed"</td><td>Investigate</td><td>The ads were either paused or pulled for a policy violation. The brand needs to know which.</td><td>Check the disapproval history in Ads Manager.</td></tr>
+      <tr><td>Product ad sends buyers to a marketplace</td><td>Business risk</td><td>Allowed, but Meta can't see the sale, so it can't optimize for buyers.</td><td>Consider the brand's own store, which already has a working cart.</td></tr>
+    </table></div>
+  </section>
+
+  <section class="block rv">
+    <h2>02 · 7C offer evaluation</h2>
+    <p class="lede">Each part of the offer scored out of 5.</p>
+    <div class="grid2">
+      <div class="bars">
+        <div class="bar"><div class="lbl">Core customer<span>4/5</span></div><div class="trk"><div class="f g" data-w="80"></div></div></div>
+        <div class="bar"><div class="lbl">Clear outcome<span>4/5</span></div><div class="trk"><div class="f g" data-w="80"></div></div></div>
+        <div class="bar"><div class="lbl">Convincing mechanism<span>4/5</span></div><div class="trk"><div class="f g" data-w="80"></div></div></div>
+        <div class="bar"><div class="lbl">Complete value stack<span>4/5</span></div><div class="trk"><div class="f g" data-w="80"></div></div></div>
+        <div class="bar"><div class="lbl">Confidence builders<span>4/5</span></div><div class="trk"><div class="f g" data-w="80"></div></div></div>
+        <div class="bar"><div class="lbl">Compelling trigger<span>3/5</span></div><div class="trk"><div class="f o" data-w="60"></div></div></div>
+        <div class="bar"><div class="lbl">Cost justification<span>3/5</span></div><div class="trk"><div class="f o" data-w="60"></div></div></div>
+      </div>
+      <div>
+        <div class="mini" style="margin-bottom:12px"><h4>Strongest: mechanism + outcome</h4><p>One lightweight liquid that gives an instant glow and works several ways: on bare skin, over makeup, or mixed with foundation.</p></div>
+        <div class="mini" style="margin-bottom:12px"><h4>Weakest: reason to buy now</h4><p>"NEW" and "Don't miss out" with no real deadline. The ₱349 price isn't tied to any value comparison.</p></div>
+        <div class="mini"><h4>Top fix</h4><p>Build the offer around multi-use value and shade range, add a launch incentive only if one is real, and keep one clear path to purchase.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rv">
+    <h2>03 · Meta Pixel event check</h2>
+    <p class="lede">Tested with Meta Pixel Helper on the brand's website.</p>
+    <div class="grid2">
+      <div class="funnel">
+        <div style="width:100%;background:var(--good)">PageView<small>Fired</small></div>
+        <div style="width:88%;background:var(--good)">ViewContent<small>Fired</small></div>
+        <div style="width:76%;background:var(--bad)">AddToCart<small>Not visible: cart is on the marketplace</small></div>
+        <div style="width:64%;background:var(--bad)">InitiateCheckout<small>Not visible</small></div>
+        <div style="width:52%;background:var(--bad)">Purchase<small>Not visible</small></div>
+      </div>
+      <div>
+        <p>The Pixel works and shows no errors. The gap is in the funnel itself: checkout happens on Shopee, Lazada or TikTok Shop, where the brand can't install the Meta Pixel or Conversions API.</p>
+        <p>So Meta can only optimize toward people who <b>viewed</b> the product, not people who <b>bought</b> it.</p>
+        <div class="note">Fix: send paid traffic to the brand's own store checkout so Purchase events can fire, or add the marketplaces' own pixel data as a second source.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block rv">
+    <h2>04 · Final verdict</h2>
+    <div class="ba">
+      <div class="side after"><span>Biggest strength</span><b style="font-size:20px">Known brand, clear ₱349 price</b></div>
+      <div class="arrow">vs</div>
+      <div class="side before"><span>Biggest risk</span><b style="font-size:20px">Sales invisible to Meta + unauthorized civic ad</b></div>
+    </div>
+    <p style="margin-top:22px;font-size:17px;color:var(--ink)">"This business is <b>ready to test, but not ready to scale</b>. Its Pixel can measure page and product views but not purchases, because checkout happens off-platform, and one of its ads touches civic content without proper disclosure."</p>
+    <h3 style="font-family:var(--sans);font-size:17px;margin:20px 0 8px">First things to fix</h3>
+    <ul>
+      <li>Fix tracking: move paid traffic to the brand's own checkout, or add marketplace pixel data.</li>
+      <li>At the same time, authorize the voter-registration ad or take it off the ad account.</li>
+      <li>Then strengthen the offer's reason to buy now before raising the budget.</li>
+    </ul>
+  </section>
+
+  <div class="cta-band rv">
+    <h2>Not sure your account is ready to scale?</h2>
+    <p>Book a free call and I'll run the same policy, offer and tracking check on your ads.</p>
+    <a class="btn" href="https://calendly.com/romarbarbacena0/30min" target="_blank" rel="noopener">Book Consultation</a>
+  </div>
+</main>
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Romar Barbacena</span><a href="index.html#work">← Back to case studies</a></div></footer>
+<script src="app.js"></script>
+</body>
+</html>
